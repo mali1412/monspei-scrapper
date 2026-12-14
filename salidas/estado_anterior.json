@@ -1,7 +1,7 @@
 {
   "_meta": {
     "total": 97,
-    "timestamp": "11/12/2026 03:07:52"
+    "timestamp": "14/12/2026 04:17:01"
   },
   "ACTINVER": true,
   "AFIRME": true,
@@ -17,7 +17,7 @@
   "BANCOPPEL": true,
   "BANCREA": true,
   "BANJERCITO": true,
-  "BANK OF AMERICA": false,
+  "BANK OF AMERICA": true,
   "BANK OF CHINA": false,
   "BANKAOOL": true,
   "BANOBRAS": true,
@@ -35,6 +35,7 @@
   "CASHI CUENTA": true,
   "CITI MEXICO": true,
   "CLS": true,
+  "COBRE": true,
   "COMPARTAMOS": true,
   "CONSUBANCO": true,
   "COOPDESARROLLO": false,
@@ -89,7 +90,6 @@
   "SHINHAN": false,
   "SPIN BY OXXO": true,
   "STP": true,
-  "TESORED": true,
   "TRANSFER": true,
   "TRANSFER DIRECT": true,
   "TRF": true,
