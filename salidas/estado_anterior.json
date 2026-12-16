@@ -1,7 +1,7 @@
 {
   "_meta": {
     "total": 97,
-    "timestamp": "15/12/2026 01:46:29"
+    "timestamp": "15/12/2026 21:14:31"
   },
   "ACTINVER": true,
   "AFIRME": true,
@@ -34,7 +34,7 @@
   "CAJA TELEFONIST": true,
   "CASHI CUENTA": true,
   "CITI MEXICO": true,
-  "CLS": true,
+  "CLS": false,
   "COBRE": true,
   "COMPARTAMOS": true,
   "CONSUBANCO": true,
@@ -94,7 +94,7 @@
   "TRANSFER DIRECT": true,
   "TRF": true,
   "UALA": true,
-  "UNAGRA": true,
+  "UNAGRA": false,
   "VALMEX": false,
   "VALUE": true,
   "VE POR MAS": true,
