@@ -1,7 +1,7 @@
 {
   "_meta": {
     "total": 98,
-    "timestamp": "23/12/2026 19:22:50"
+    "timestamp": "24/12/2026 01:50:15"
   },
   "ACTINVER": true,
   "AFIRME": true,
@@ -34,7 +34,7 @@
   "CAJA TELEFONIST": true,
   "CASHI CUENTA": true,
   "CITI MEXICO": true,
-  "CLS": false,
+  "CLS": true,
   "COBRE": true,
   "COMPARTAMOS": true,
   "CONSUBANCO": true,
@@ -81,7 +81,7 @@
   "NVIO": true,
   "OPENBANK": true,
   "PAGATODO": true,
-  "PPBALANCEMX": false,
+  "PPBALANCEMX": true,
   "PROFUTURO": false,
   "Peibo": true,
   "REVOLUT BANK": true,
@@ -95,9 +95,9 @@
   "TRANSFER DIRECT": true,
   "TRF": true,
   "UALA": true,
-  "UNAGRA": false,
+  "UNAGRA": true,
   "VALMEX": false,
-  "VALUE": false,
+  "VALUE": true,
   "VE POR MAS": true,
   "VOLKSWAGEN": true,
   "albo": true
