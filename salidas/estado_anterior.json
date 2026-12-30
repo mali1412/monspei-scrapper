@@ -1,7 +1,7 @@
 {
   "_meta": {
     "total": 98,
-    "timestamp": "29/12/2026 20:58:25"
+    "timestamp": "30/12/2026 04:34:56"
   },
   "ACTINVER": true,
   "AFIRME": true,
@@ -34,7 +34,7 @@
   "CAJA TELEFONIST": true,
   "CASHI CUENTA": true,
   "CITI MEXICO": true,
-  "CLS": false,
+  "CLS": true,
   "COBRE": true,
   "COMPARTAMOS": true,
   "CONSUBANCO": true,
@@ -95,9 +95,9 @@
   "TRANSFER DIRECT": true,
   "TRF": true,
   "UALA": true,
-  "UNAGRA": false,
+  "UNAGRA": true,
   "VALMEX": false,
-  "VALUE": false,
+  "VALUE": true,
   "VE POR MAS": true,
   "VOLKSWAGEN": true,
   "albo": true
