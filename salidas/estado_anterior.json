@@ -1,7 +1,7 @@
 {
   "_meta": {
     "total": 98,
-    "timestamp": "30/12/2026 12:00:12"
+    "timestamp": "30/12/2026 17:30:45"
   },
   "ACTINVER": true,
   "AFIRME": true,
@@ -28,7 +28,7 @@
   "BARCLAYS": true,
   "BBASE": true,
   "BBVA MEXICO": true,
-  "BMONEX": false,
+  "BMONEX": true,
   "BaBien": true,
   "CAJA POP MEXICA": true,
   "CAJA TELEFONIST": true,
