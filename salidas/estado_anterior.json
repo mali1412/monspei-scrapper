@@ -1,7 +1,7 @@
 {
   "_meta": {
     "total": 98,
-    "timestamp": "30/12/2026 21:51:25"
+    "timestamp": "31/12/2026 05:49:30"
   },
   "ACTINVER": true,
   "AFIRME": true,
@@ -25,10 +25,10 @@
   "BANREGIO": true,
   "BANSI": true,
   "BANXICO": true,
-  "BARCLAYS": false,
+  "BARCLAYS": true,
   "BBASE": true,
   "BBVA MEXICO": true,
-  "BMONEX": true,
+  "BMONEX": false,
   "BaBien": true,
   "CAJA POP MEXICA": true,
   "CAJA TELEFONIST": true,
@@ -97,7 +97,7 @@
   "UALA": true,
   "UNAGRA": false,
   "VALMEX": false,
-  "VALUE": false,
+  "VALUE": true,
   "VE POR MAS": true,
   "VOLKSWAGEN": true,
   "albo": true
